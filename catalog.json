@@ -4,101 +4,24 @@
   "canonical": "https://soundcloud.com/pai-dj",
   "satellite": "https://soundcloud.com/j-kast-603838038",
   "featured": [
-    "take-one-slow-breath",
-    "tell-me-something-new-1-234",
-    "the-kid-came-home",
-    "keep-a-place-for-me",
-    "dust-and-ripples-remastered",
+    "end-of-the-lies-studio",
+    "where-the-wild-wind-blows",
+    "say-what-you-do",
+    "dirty-white-boy-we-back",
+    "numbers-dont-lie-3-remastered",
     "ba-da-da-ta"
   ],
   "tracks": [
     {
-      "id": "take-one-slow-breath",
-      "title": "Take One Slow Breath",
+      "id": "end-of-the-lies-studio",
+      "title": "END OF THE LIES",
       "artist": "PDRAGONLABS",
-      "genre": "Deep House Techno",
-      "soundcloud": "https://soundcloud.com/pai-dj/take-one-slow-breath",
-      "trackId": "2413178916",
-      "artwork": "https://i1.sndcdn.com/artworks-AW9MccIj1xULyb1m-aFHCdg-t500x500.jpg",
-      "hook": "Take One Slow Breath — leave the deck on.",
-      "note": "Take One Slow Breath — leave the deck on."
-    },
-    {
-      "id": "tell-me-something-new-1-234",
-      "title": "Tell Me Something New",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/tell-me-something-new-1-234",
-      "trackId": "2413321215",
-      "artwork": "https://i1.sndcdn.com/artworks-9v259npQ4y7zYyL2-ihC9Tg-t500x500.jpg",
-      "hook": "Tell Me Something New — leave the deck on.",
-      "note": "Tell Me Something New — leave the deck on."
-    },
-    {
-      "id": "the-kid-came-home",
-      "title": "The Kid Came Home",
-      "artist": "PDRAGONLABS",
-      "genre": "Country Rock",
-      "soundcloud": "https://soundcloud.com/pai-dj/the-kid-came-home",
-      "trackId": "2437446672",
-      "artwork": "https://i1.sndcdn.com/artworks-QZqeOWjSXuVIMcOO-oeRPXg-t500x500.jpg",
-      "hook": "The Kid Came Home — leave the deck on.",
-      "note": "The Kid Came Home — leave the deck on."
-    },
-    {
-      "id": "keep-a-place-for-me",
-      "title": "Keep a Place for Me",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/keep-a-place-for-me",
-      "trackId": "2439161196",
-      "artwork": "https://i1.sndcdn.com/artworks-UB1hpWm5QV9NBe9S-Nn6Xgw-t500x500.jpg",
-      "hook": "Keep a Place for Me — leave the deck on.",
-      "note": "Keep a Place for Me — leave the deck on."
-    },
-    {
-      "id": "dust-and-ripples-remastered",
-      "title": "Dust and Ripples (remastered)",
-      "artist": "PDRAGONLABS",
-      "genre": "country rock, Southern hip-hop",
-      "soundcloud": "https://soundcloud.com/pai-dj/dust-and-ripples-remastered",
-      "trackId": "2440939269",
-      "artwork": "https://i1.sndcdn.com/artworks-p5vJ2owPZjjw1viY-rZq19g-t500x500.jpg",
-      "hook": "Dust and Ripples (remastered) — leave the deck on.",
-      "note": "Dust and Ripples (remastered) — leave the deck on."
-    },
-    {
-      "id": "ba-da-da-ta",
-      "title": "Ba Da Da Ta",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/ba-da-da-ta",
-      "trackId": "2442821457",
-      "artwork": "https://i1.sndcdn.com/artworks-cJIuuQRQ98Nl0Q0A-zX3bOQ-t500x500.jpg",
-      "hook": "Ba Da Da Ta — leave the deck on.",
-      "note": "Ba Da Da Ta — leave the deck on."
-    },
-    {
-      "id": "numbers-dont-lie-3-remastered",
-      "title": "Numbers Don't Lie _3 (remastered)",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/numbers-dont-lie-3-remastered",
-      "trackId": "2442874137",
-      "artwork": "https://i1.sndcdn.com/artworks-7LT9uaPK7xh2Nog6-YSdJ6Q-t500x500.jpg",
-      "hook": "Numbers Don't Lie _3 (remastered) — leave the deck on.",
-      "note": "Numbers Don't Lie _3 (remastered) — leave the deck on."
-    },
-    {
-      "id": "say-what-you-do",
-      "title": "Say What You Do",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/say-what-you-do",
-      "trackId": "2443834233",
-      "artwork": "https://i1.sndcdn.com/artworks-66Gz3ywEEoaKxzSe-RpxieA-t500x500.jpg",
-      "hook": "Say What You Do — leave the deck on.",
-      "note": "Say What You Do — leave the deck on."
+      "genre": "Country-rock, Southern hip-hop",
+      "soundcloud": "https://soundcloud.com/pai-dj/end-of-the-lies-studio",
+      "trackId": "2444462313",
+      "artwork": "https://i1.sndcdn.com/artworks-NeCQLvzG5hejQstr-Y9fzxw-t500x500.jpg",
+      "hook": "END OF THE LIES — leave the deck on.",
+      "note": "END OF THE LIES — leave the deck on."
     },
     {
       "id": "where-the-wild-wind-blows",
@@ -112,15 +35,15 @@
       "note": "Where the Wild Wind Blows — leave the deck on."
     },
     {
-      "id": "end-of-the-lies-studio",
-      "title": "END OF THE LIES",
+      "id": "say-what-you-do",
+      "title": "Say What You Do",
       "artist": "PDRAGONLABS",
-      "genre": "Country-rock, Southern hip-hop",
-      "soundcloud": "https://soundcloud.com/pai-dj/end-of-the-lies-studio",
-      "trackId": "2444462313",
-      "artwork": "https://i1.sndcdn.com/artworks-NeCQLvzG5hejQstr-Y9fzxw-t500x500.jpg",
-      "hook": "END OF THE LIES — leave the deck on.",
-      "note": "END OF THE LIES — leave the deck on."
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/say-what-you-do",
+      "trackId": "2443834233",
+      "artwork": "https://i1.sndcdn.com/artworks-66Gz3ywEEoaKxzSe-RpxieA-t500x500.jpg",
+      "hook": "Say What You Do — leave the deck on.",
+      "note": "Say What You Do — leave the deck on."
     },
     {
       "id": "dirty-white-boy-we-back",
@@ -134,6 +57,39 @@
       "note": "Dirty White Boy, We Back — leave the deck on."
     },
     {
+      "id": "numbers-dont-lie-3-remastered",
+      "title": "Numbers Don't Lie _3 (remastered)",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/numbers-dont-lie-3-remastered",
+      "trackId": "2442874137",
+      "artwork": "https://i1.sndcdn.com/artworks-7LT9uaPK7xh2Nog6-YSdJ6Q-t500x500.jpg",
+      "hook": "Numbers Don't Lie _3 (remastered) — leave the deck on.",
+      "note": "Numbers Don't Lie _3 (remastered) — leave the deck on."
+    },
+    {
+      "id": "ba-da-da-ta",
+      "title": "Ba Da Da Ta",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/ba-da-da-ta",
+      "trackId": "2442821457",
+      "artwork": "https://i1.sndcdn.com/artworks-cJIuuQRQ98Nl0Q0A-zX3bOQ-t500x500.jpg",
+      "hook": "Ba Da Da Ta — leave the deck on.",
+      "note": "Ba Da Da Ta — leave the deck on."
+    },
+    {
+      "id": "dust-and-ripples-remastered",
+      "title": "Dust and Ripples (remastered)",
+      "artist": "PDRAGONLABS",
+      "genre": "country rock, Southern hip-hop",
+      "soundcloud": "https://soundcloud.com/pai-dj/dust-and-ripples-remastered",
+      "trackId": "2440939269",
+      "artwork": "https://i1.sndcdn.com/artworks-p5vJ2owPZjjw1viY-rZq19g-t500x500.jpg",
+      "hook": "Dust and Ripples (remastered) — leave the deck on.",
+      "note": "Dust and Ripples (remastered) — leave the deck on."
+    },
+    {
       "id": "pot-still-on",
       "title": "Pot Still On",
       "artist": "PDRAGONLABS",
@@ -145,6 +101,17 @@
       "note": "Pot Still On — leave the deck on."
     },
     {
+      "id": "keep-a-place-for-me",
+      "title": "Keep a Place for Me",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/keep-a-place-for-me",
+      "trackId": "2439161196",
+      "artwork": "https://i1.sndcdn.com/artworks-UB1hpWm5QV9NBe9S-Nn6Xgw-t500x500.jpg",
+      "hook": "Keep a Place for Me — leave the deck on.",
+      "note": "Keep a Place for Me — leave the deck on."
+    },
+    {
       "id": "terminal-pulse",
       "title": "Terminal Pulse",
       "artist": "PDRAGONLABS",
@@ -154,6 +121,17 @@
       "artwork": "https://i1.sndcdn.com/artworks-Y2ZsR8VrBsBqbvfw-K987Hw-t500x500.jpg",
       "hook": "Terminal Pulse — leave the deck on.",
       "note": "Terminal Pulse — leave the deck on."
+    },
+    {
+      "id": "the-kid-came-home",
+      "title": "The Kid Came Home",
+      "artist": "PDRAGONLABS",
+      "genre": "Country Rock",
+      "soundcloud": "https://soundcloud.com/pai-dj/the-kid-came-home",
+      "trackId": "2437446672",
+      "artwork": "https://i1.sndcdn.com/artworks-QZqeOWjSXuVIMcOO-oeRPXg-t500x500.jpg",
+      "hook": "The Kid Came Home — leave the deck on.",
+      "note": "The Kid Came Home — leave the deck on."
     },
     {
       "id": "the-tracks-are-mine",
@@ -299,17 +277,6 @@
       "note": "A Minor Arp"
     },
     {
-      "id": "even-in-love-stay",
-      "title": "Even in Love Stay",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/even-in-love-stay",
-      "trackId": "2418406977",
-      "artwork": "https://i1.sndcdn.com/artworks-LKuwyP87kSZ0rBqy-hvhXMA-t500x500.jpg",
-      "hook": "Even in Love Stay — leave the deck on.",
-      "note": "Even in Love Stay — leave the deck on."
-    },
-    {
       "id": "the-fire-turns-to-stone",
       "title": "The Fire Turns to Stone",
       "artist": "PDRAGONLABS",
@@ -319,6 +286,17 @@
       "artwork": "https://i1.sndcdn.com/artworks-RGaFgIVScA5grJyx-LBqKqA-t500x500.jpg",
       "hook": "The Fire Turns to Stone — leave the deck on.",
       "note": "The Fire Turns to Stone — leave the deck on."
+    },
+    {
+      "id": "even-in-love-stay",
+      "title": "Even in Love Stay",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/even-in-love-stay",
+      "trackId": "2418406977",
+      "artwork": "https://i1.sndcdn.com/artworks-LKuwyP87kSZ0rBqy-hvhXMA-t500x500.jpg",
+      "hook": "Even in Love Stay — leave the deck on.",
+      "note": "Even in Love Stay — leave the deck on."
     },
     {
       "id": "even-in-love",
@@ -363,6 +341,28 @@
       "artwork": "https://i1.sndcdn.com/artworks-bPrz25KRG9TNtIRx-Tty17Q-t500x500.jpg",
       "hook": "Sunny Saturdays — leave the deck on.",
       "note": "Sunny Saturdays — leave the deck on."
+    },
+    {
+      "id": "tell-me-something-new-1-234",
+      "title": "Tell Me Something New",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/tell-me-something-new-1-234",
+      "trackId": "2413321215",
+      "artwork": "https://i1.sndcdn.com/artworks-9v259npQ4y7zYyL2-ihC9Tg-t500x500.jpg",
+      "hook": "Tell Me Something New — leave the deck on.",
+      "note": "Tell Me Something New — leave the deck on."
+    },
+    {
+      "id": "take-one-slow-breath",
+      "title": "Take One Slow Breath",
+      "artist": "PDRAGONLABS",
+      "genre": "Deep House Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/take-one-slow-breath",
+      "trackId": "2413178916",
+      "artwork": "https://i1.sndcdn.com/artworks-AW9MccIj1xULyb1m-aFHCdg-t500x500.jpg",
+      "hook": "Take One Slow Breath — leave the deck on.",
+      "note": "Take One Slow Breath — leave the deck on."
     },
     {
       "id": "ashes-into-fire",
@@ -563,138 +563,6 @@
       "note": "Iron Pressure — leave the deck on."
     },
     {
-      "id": "past-the-quarry",
-      "title": "Past the Quarry",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/past-the-quarry",
-      "trackId": "2402995854",
-      "artwork": "https://i1.sndcdn.com/artworks-bjaayHXaCaBoFoqp-QRKYcw-t500x500.jpg",
-      "hook": "Past the Quarry — leave the deck on.",
-      "note": "Past the Quarry — leave the deck on."
-    },
-    {
-      "id": "warehouse-pressure",
-      "title": "Warehouse Pressure",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/warehouse-pressure",
-      "trackId": "2402528166",
-      "artwork": "https://i1.sndcdn.com/artworks-QR8kHKbTZRfjxPZF-HeuwAA-t500x500.jpg",
-      "hook": "Warehouse Pressure — leave the deck on.",
-      "note": "Warehouse Pressure — leave the deck on."
-    },
-    {
-      "id": "surrender-the-light",
-      "title": "Surrender the Light",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/surrender-the-light",
-      "trackId": "2401934688",
-      "artwork": "https://i1.sndcdn.com/artworks-vgyR8m0Q0ay2cp5E-6ttz1w-t500x500.jpg",
-      "hook": "Surrender the Light — leave the blinds open.",
-      "note": "Surrender the Light — leave the blinds open."
-    },
-    {
-      "id": "the-grid-demands",
-      "title": "The Grid Demands",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/the-grid-demands",
-      "trackId": "2401933536",
-      "artwork": "https://i1.sndcdn.com/artworks-vAye9jNy2xsFtWFV-qu4oDA-t500x500.jpg",
-      "hook": "The Grid Demands — leave the deck on.",
-      "note": "The Grid Demands — leave the deck on."
-    },
-    {
-      "id": "we-fuse-tonight",
-      "title": "We Fuse Tonight",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/we-fuse-tonight",
-      "trackId": "2401933005",
-      "artwork": "https://i1.sndcdn.com/artworks-IhPVRPsfzxgdUOYz-51J1mg-t500x500.jpg",
-      "hook": "We Fuse Tonight — the room finds the grid.",
-      "note": "We Fuse Tonight — the room finds the grid."
-    },
-    {
-      "id": "1-watch-the-whole-thing-blow-p1-1",
-      "title": "1: Watch the Whole Thing Blow P1",
-      "artist": "PDRAGONLABS",
-      "genre": "Techno",
-      "soundcloud": "https://soundcloud.com/pai-dj/1-watch-the-whole-thing-blow-p1-1",
-      "trackId": "2403323724",
-      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
-      "hook": "15 TrXz by P",
-      "note": "15 TrXz by P"
-    },
-    {
-      "id": "4-live-it-my-way-4",
-      "title": "4: Live It My Way",
-      "artist": "PDRAGONLABS",
-      "genre": "Techno",
-      "soundcloud": "https://soundcloud.com/pai-dj/4-live-it-my-way-4",
-      "trackId": "2403323730",
-      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
-      "hook": "15 TrXz by P",
-      "note": "15 TrXz by P"
-    },
-    {
-      "id": "5-is-that-your-signal-5",
-      "title": "5: Is That Your Signal",
-      "artist": "PDRAGONLABS",
-      "genre": "Techno",
-      "soundcloud": "https://soundcloud.com/pai-dj/5-is-that-your-signal-5",
-      "trackId": "2403323733",
-      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
-      "hook": "15 TrXz by P",
-      "note": "15 TrXz by P"
-    },
-    {
-      "id": "10-little-girl-10",
-      "title": "10: Little Girl",
-      "artist": "PDRAGONLABS",
-      "genre": "Techno",
-      "soundcloud": "https://soundcloud.com/pai-dj/10-little-girl-10",
-      "trackId": "2403323736",
-      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
-      "hook": "15 TrXz by P",
-      "note": "15 TrXz by P"
-    },
-    {
-      "id": "13-make-a-morning-out-of-misery-p2-13",
-      "title": "13: Make a Morning out of Misery P2",
-      "artist": "PDRAGONLABS",
-      "genre": "Techno",
-      "soundcloud": "https://soundcloud.com/pai-dj/13-make-a-morning-out-of-misery-p2-13",
-      "trackId": "2403323727",
-      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
-      "hook": "15 TrXz by P",
-      "note": "15 TrXz by P"
-    },
-    {
-      "id": "underground-protocol",
-      "title": "Underground Protocol",
-      "artist": "PDRAGONLABS",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/underground-protocol",
-      "trackId": "2401934034",
-      "artwork": "https://i1.sndcdn.com/artworks-IKnyRpeKW4aY16xJ-jp6IKw-t500x500.jpg",
-      "hook": "Underground Protocol — still in the machine.",
-      "note": "Underground Protocol — still in the machine."
-    },
-    {
-      "id": "mile-by-mile",
-      "title": "Mile by Mile",
-      "artist": "PDRAGONLABS",
-      "genre": "untagged",
-      "soundcloud": "https://soundcloud.com/pai-dj/mile-by-mile",
-      "trackId": "2397835116",
-      "artwork": "https://i1.sndcdn.com/artworks-5GQoJOsNIOzgc3Bx-FjV0hg-t500x500.jpg",
-      "hook": "Mile by Mile — leave the deck on.",
-      "note": "Mile by Mile — leave the deck on."
-    },
-    {
       "id": "12-make-a-morning-out-of-misery-p1-12",
       "title": "12: Make a Morning out of Misery P1",
       "artist": "PDRAGONLABS",
@@ -805,6 +673,127 @@
       "note": "15 TrXz by P"
     },
     {
+      "id": "10-little-girl-10",
+      "title": "10: Little Girl",
+      "artist": "PDRAGONLABS",
+      "genre": "Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/10-little-girl-10",
+      "trackId": "2403323736",
+      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
+      "hook": "15 TrXz by P",
+      "note": "15 TrXz by P"
+    },
+    {
+      "id": "5-is-that-your-signal-5",
+      "title": "5: Is That Your Signal",
+      "artist": "PDRAGONLABS",
+      "genre": "Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/5-is-that-your-signal-5",
+      "trackId": "2403323733",
+      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
+      "hook": "15 TrXz by P",
+      "note": "15 TrXz by P"
+    },
+    {
+      "id": "4-live-it-my-way-4",
+      "title": "4: Live It My Way",
+      "artist": "PDRAGONLABS",
+      "genre": "Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/4-live-it-my-way-4",
+      "trackId": "2403323730",
+      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
+      "hook": "15 TrXz by P",
+      "note": "15 TrXz by P"
+    },
+    {
+      "id": "13-make-a-morning-out-of-misery-p2-13",
+      "title": "13: Make a Morning out of Misery P2",
+      "artist": "PDRAGONLABS",
+      "genre": "Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/13-make-a-morning-out-of-misery-p2-13",
+      "trackId": "2403323727",
+      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
+      "hook": "15 TrXz by P",
+      "note": "15 TrXz by P"
+    },
+    {
+      "id": "1-watch-the-whole-thing-blow-p1-1",
+      "title": "1: Watch the Whole Thing Blow P1",
+      "artist": "PDRAGONLABS",
+      "genre": "Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/1-watch-the-whole-thing-blow-p1-1",
+      "trackId": "2403323724",
+      "artwork": "https://i1.sndcdn.com/artworks-NMsITycIFRNaOL8N-xgjtHA-t500x500.jpg",
+      "hook": "15 TrXz by P",
+      "note": "15 TrXz by P"
+    },
+    {
+      "id": "past-the-quarry",
+      "title": "Past the Quarry",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/past-the-quarry",
+      "trackId": "2402995854",
+      "artwork": "https://i1.sndcdn.com/artworks-bjaayHXaCaBoFoqp-QRKYcw-t500x500.jpg",
+      "hook": "Past the Quarry — leave the deck on.",
+      "note": "Past the Quarry — leave the deck on."
+    },
+    {
+      "id": "warehouse-pressure",
+      "title": "Warehouse Pressure",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/warehouse-pressure",
+      "trackId": "2402528166",
+      "artwork": "https://i1.sndcdn.com/artworks-QR8kHKbTZRfjxPZF-HeuwAA-t500x500.jpg",
+      "hook": "Warehouse Pressure — leave the deck on.",
+      "note": "Warehouse Pressure — leave the deck on."
+    },
+    {
+      "id": "surrender-the-light",
+      "title": "Surrender the Light",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/surrender-the-light",
+      "trackId": "2401934688",
+      "artwork": "https://i1.sndcdn.com/artworks-vgyR8m0Q0ay2cp5E-6ttz1w-t500x500.jpg",
+      "hook": "Surrender the Light — leave the blinds open.",
+      "note": "Surrender the Light — leave the blinds open."
+    },
+    {
+      "id": "underground-protocol",
+      "title": "Underground Protocol",
+      "artist": "PDRAGONLABS",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/underground-protocol",
+      "trackId": "2401934034",
+      "artwork": "https://i1.sndcdn.com/artworks-IKnyRpeKW4aY16xJ-jp6IKw-t500x500.jpg",
+      "hook": "Underground Protocol — still in the machine.",
+      "note": "Underground Protocol — still in the machine."
+    },
+    {
+      "id": "the-grid-demands",
+      "title": "The Grid Demands",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/the-grid-demands",
+      "trackId": "2401933536",
+      "artwork": "https://i1.sndcdn.com/artworks-vAye9jNy2xsFtWFV-qu4oDA-t500x500.jpg",
+      "hook": "The Grid Demands — leave the deck on.",
+      "note": "The Grid Demands — leave the deck on."
+    },
+    {
+      "id": "we-fuse-tonight",
+      "title": "We Fuse Tonight",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/we-fuse-tonight",
+      "trackId": "2401933005",
+      "artwork": "https://i1.sndcdn.com/artworks-IhPVRPsfzxgdUOYz-51J1mg-t500x500.jpg",
+      "hook": "We Fuse Tonight — the room finds the grid.",
+      "note": "We Fuse Tonight — the room finds the grid."
+    },
+    {
       "id": "rust-on-glass-v6",
       "title": "Rust on Glass v6",
       "artist": "PDRAGONLABS",
@@ -893,48 +882,15 @@
       "note": "462 Hard Work  -Still in IT — leave the deck on."
     },
     {
-      "id": "neon-pulse6-6",
-      "title": "Neon Pulse6",
+      "id": "mile-by-mile",
+      "title": "Mile by Mile",
       "artist": "PDRAGONLABS",
-      "genre": "Tape",
-      "soundcloud": "https://soundcloud.com/pai-dj/neon-pulse6-6",
-      "trackId": "2342932862",
-      "artwork": "https://i1.sndcdn.com/artworks-lAJEzY02hoAsU6Xy-nENcQQ-t500x500.jpg",
-      "hook": "Neon Pulse6 — leave the deck on.",
-      "note": "Neon Pulse6 — leave the deck on."
-    },
-    {
-      "id": "pray",
-      "title": "Pray",
-      "artist": "PDRAGONLABS",
-      "genre": "Tape",
-      "soundcloud": "https://soundcloud.com/pai-dj/pray",
-      "trackId": "2329082081",
-      "artwork": "https://i1.sndcdn.com/artworks-qjlZSrzQToPJdT5v-yRzIlw-t500x500.jpg",
-      "hook": "Pray — leave the deck on.",
-      "note": "Pray — leave the deck on."
-    },
-    {
-      "id": "when-your-words-mean-more-to",
-      "title": "Oh No {When Your Words Mean More to Me} (DJP)",
-      "artist": "PDRAGONLABS",
-      "genre": "Tape",
-      "soundcloud": "https://soundcloud.com/pai-dj/when-your-words-mean-more-to",
-      "trackId": "2209224281",
-      "artwork": "https://i1.sndcdn.com/artworks-cyM43slz3SikilTm-8z6pIw-t500x500.jpg",
-      "hook": "Music TraX by J",
-      "note": "Music TraX by J"
-    },
-    {
-      "id": "ill-b3-h3r3-tomorrow",
-      "title": "I'll B3 H3r3 TOmOrrOw",
-      "artist": "PDRAGONLABS",
-      "genre": "Tape",
-      "soundcloud": "https://soundcloud.com/pai-dj/ill-b3-h3r3-tomorrow",
-      "trackId": "2338505294",
-      "artwork": "https://i1.sndcdn.com/artworks-z1PntSc1DVsKUpzm-JEBQyA-t500x500.jpg",
-      "hook": "I'll B3 H3r3 TOmOrrOw — leave the deck on.",
-      "note": "I'll B3 H3r3 TOmOrrOw — leave the deck on."
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/mile-by-mile",
+      "trackId": "2397835116",
+      "artwork": "https://i1.sndcdn.com/artworks-5GQoJOsNIOzgc3Bx-FjV0hg-t500x500.jpg",
+      "hook": "Mile by Mile — leave the deck on.",
+      "note": "Mile by Mile — leave the deck on."
     },
     {
       "id": "into-the-light",
@@ -959,15 +915,15 @@
       "note": "Did You Know — leave the deck on."
     },
     {
-      "id": "saharan-dust",
-      "title": "Saharan Dust",
+      "id": "night-groove",
+      "title": "Night Groove",
       "artist": "PDRAGONLABS",
-      "genre": "Liminal",
-      "soundcloud": "https://soundcloud.com/pai-dj/saharan-dust",
-      "trackId": "2395564647",
-      "artwork": "https://i1.sndcdn.com/artworks-DUValOdD0K1W2ziU-uumHYQ-t500x500.jpg",
-      "hook": "Saharan Dust — grit on the needle.",
-      "note": "Saharan Dust — grit on the needle."
+      "genre": "Night Tape",
+      "soundcloud": "https://soundcloud.com/pai-dj/night-groove",
+      "trackId": "2395691880",
+      "artwork": "https://i1.sndcdn.com/artworks-MF7TSGyFxA0ZIMA8-G3awmQ-t500x500.jpg",
+      "hook": "Night Groove — the room finds the grid.",
+      "note": "Night Groove — the room finds the grid."
     },
     {
       "id": "the-silent-exits",
@@ -981,17 +937,6 @@
       "note": "The Silent Exits — leave the deck on."
     },
     {
-      "id": "night-groove",
-      "title": "Night Groove",
-      "artist": "PDRAGONLABS",
-      "genre": "Night Tape",
-      "soundcloud": "https://soundcloud.com/pai-dj/night-groove",
-      "trackId": "2395691880",
-      "artwork": "https://i1.sndcdn.com/artworks-MF7TSGyFxA0ZIMA8-G3awmQ-t500x500.jpg",
-      "hook": "Night Groove — the room finds the grid.",
-      "note": "Night Groove — the room finds the grid."
-    },
-    {
       "id": "sync-lock",
       "title": "Sync Lock",
       "artist": "PDRAGONLABS",
@@ -1001,6 +946,17 @@
       "artwork": "https://i1.sndcdn.com/artworks-omOB8LUkrHt2v3SJ-kL7OEw-t500x500.jpg",
       "hook": "Sync Lock — the room finds the grid.",
       "note": "Sync Lock — the room finds the grid."
+    },
+    {
+      "id": "saharan-dust",
+      "title": "Saharan Dust",
+      "artist": "PDRAGONLABS",
+      "genre": "Liminal",
+      "soundcloud": "https://soundcloud.com/pai-dj/saharan-dust",
+      "trackId": "2395564647",
+      "artwork": "https://i1.sndcdn.com/artworks-DUValOdD0K1W2ziU-uumHYQ-t500x500.jpg",
+      "hook": "Saharan Dust — grit on the needle.",
+      "note": "Saharan Dust — grit on the needle."
     },
     {
       "id": "bucket-seat-splash",
@@ -1052,19 +1008,6 @@
       "lyrics": "[verse]\nclock on the wall stuck between ticks\nfan cutting circles out of the dusk\ntape deck glowing like it knows too much\none step from collapse, don't ask it to hush\n\n[chorus]\nwe're one step from collapse\nthe stereo can't decide which side\nspring in the tank, slide going wide\nleave the room on, let the signal ride\n\n[verse]\nradio talking to nobody home\norgan pad hanging off a frayed bone\ndrums late on purpose, bass like a drone\nif it holds together that's a loan"
     },
     {
-      "id": "the-quiet-air",
-      "title": "The Quiet Air",
-      "subtitle": "Adult-contemporary ballad",
-      "artist": "PDRAGONLABS",
-      "duration": "5:55",
-      "genre": "Adult-contemporary ballad",
-      "soundcloud": "https://soundcloud.com/pai-dj/the-quiet-air",
-      "trackId": "2391185985",
-      "artwork": "https://i1.sndcdn.com/artworks-oynjHwTa7zsnZuos-jUEoAg-t500x500.jpg",
-      "note": "Nothing loud. Everything still here.",
-      "hook": "Nothing loud. Everything still here."
-    },
-    {
       "id": "down-this-road",
       "title": "Down This Road",
       "subtitle": "Country Rock",
@@ -1090,6 +1033,19 @@
       "hook": "A map that won't stay folded."
     },
     {
+      "id": "the-quiet-air",
+      "title": "The Quiet Air",
+      "subtitle": "Adult-contemporary ballad",
+      "artist": "PDRAGONLABS",
+      "duration": "5:55",
+      "genre": "Adult-contemporary ballad",
+      "soundcloud": "https://soundcloud.com/pai-dj/the-quiet-air",
+      "trackId": "2391185985",
+      "artwork": "https://i1.sndcdn.com/artworks-oynjHwTa7zsnZuos-jUEoAg-t500x500.jpg",
+      "note": "Nothing loud. Everything still here.",
+      "hook": "Nothing loud. Everything still here."
+    },
+    {
       "id": "doin-it-well-2",
       "title": "Doin IT Well",
       "artist": "PDRAGONLABS",
@@ -1100,18 +1056,6 @@
       "artwork": "https://i1.sndcdn.com/artworks-zwzdHp48hJg5dbhi-eSXSKw-t500x500.jpg",
       "note": "Long form. Still doing it.",
       "hook": "Long form. Still doing it."
-    },
-    {
-      "id": "the-fork-in-the-dirt-road-3",
-      "title": "The Fork in the Dirt Road",
-      "artist": "PDRAGONLABS",
-      "duration": "4:25",
-      "genre": "Country Rock",
-      "soundcloud": "https://soundcloud.com/pai-dj/the-fork-in-the-dirt-road-3",
-      "trackId": "2388361440",
-      "artwork": "https://i1.sndcdn.com/artworks-NCT8yRwNuy4yfbwy-uzVoWQ-t500x500.jpg",
-      "note": "Two ways. Same dust.",
-      "hook": "Two ways. Same dust."
     },
     {
       "id": "odin4ry-d4ys",
@@ -1126,16 +1070,16 @@
       "hook": "Ordinary days with the vowels sold off."
     },
     {
-      "id": "torn-between-two-headlights-10",
-      "title": "Torn Between Two Headlights",
+      "id": "the-fork-in-the-dirt-road-3",
+      "title": "The Fork in the Dirt Road",
       "artist": "PDRAGONLABS",
-      "duration": "3:13",
+      "duration": "4:25",
       "genre": "Country Rock",
-      "soundcloud": "https://soundcloud.com/pai-dj/torn-between-two-headlights-10",
-      "trackId": "2388361416",
+      "soundcloud": "https://soundcloud.com/pai-dj/the-fork-in-the-dirt-road-3",
+      "trackId": "2388361440",
       "artwork": "https://i1.sndcdn.com/artworks-NCT8yRwNuy4yfbwy-uzVoWQ-t500x500.jpg",
-      "note": "Two beams. One road.",
-      "hook": "Two beams. One road."
+      "note": "Two ways. Same dust.",
+      "hook": "Two ways. Same dust."
     },
     {
       "id": "burn-the-bridge-or-cross-it-6",
@@ -1162,16 +1106,16 @@
       "hook": "The choice already happened."
     },
     {
-      "id": "correspondence-engine",
-      "title": "Correspondence Engine",
+      "id": "torn-between-two-headlights-10",
+      "title": "Torn Between Two Headlights",
       "artist": "PDRAGONLABS",
-      "duration": "3:27",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/correspondence-engine",
-      "trackId": "2387616762",
-      "artwork": "https://i1.sndcdn.com/artworks-7yoq6OaWAXcntehi-GAivKA-t500x500.jpg",
-      "note": "Letters that write themselves.",
-      "hook": "Letters that write themselves."
+      "duration": "3:13",
+      "genre": "Country Rock",
+      "soundcloud": "https://soundcloud.com/pai-dj/torn-between-two-headlights-10",
+      "trackId": "2388361416",
+      "artwork": "https://i1.sndcdn.com/artworks-NCT8yRwNuy4yfbwy-uzVoWQ-t500x500.jpg",
+      "note": "Two beams. One road.",
+      "hook": "Two beams. One road."
     },
     {
       "id": "stay-out-of-love",
@@ -1186,136 +1130,16 @@
       "hook": "Stay. Out. Of love."
     },
     {
-      "id": "digital-leech-5",
-      "title": "Digital Leech",
+      "id": "circuit-dream-state-3",
+      "title": "Circuit Dream State",
       "artist": "PDRAGONLABS",
-      "duration": "2:47",
+      "duration": "2:33",
       "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/digital-leech-5",
-      "trackId": "2387662716",
+      "soundcloud": "https://soundcloud.com/pai-dj/circuit-dream-state-3",
+      "trackId": "2387662746",
       "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "It feeds on the signal.",
-      "hook": "It feeds on the signal."
-    },
-    {
-      "id": "data-ghost-4",
-      "title": "Data Ghost",
-      "artist": "PDRAGONLABS",
-      "duration": "2:31",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/data-ghost-4",
-      "trackId": "2387662722",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "Deleted. Still here.",
-      "hook": "Deleted. Still here."
-    },
-    {
-      "id": "echo-chamber-code-6",
-      "title": "Echo Chamber Code",
-      "artist": "PDRAGONLABS",
-      "duration": "2:23",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/echo-chamber-code-6",
-      "trackId": "2387662713",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "The room compiles you.",
-      "hook": "The room compiles you."
-    },
-    {
-      "id": "binary-snare-1",
-      "title": "Binary Snare",
-      "artist": "PDRAGONLABS",
-      "duration": "2:41",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/binary-snare-1",
-      "trackId": "2387662719",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "Ones and zeros on the two and four.",
-      "hook": "Ones and zeros on the two and four."
-    },
-    {
-      "id": "phantom-upload-13",
-      "title": "Phantom Upload",
-      "artist": "PDRAGONLABS",
-      "duration": "2:14",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/phantom-upload-13",
-      "trackId": "2387662740",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "It posted itself.",
-      "hook": "It posted itself."
-    },
-    {
-      "id": "protocol-breach-14",
-      "title": "Protocol Breach",
-      "artist": "PDRAGONLABS",
-      "duration": "2:20",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/protocol-breach-14",
-      "trackId": "2387662728",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "The handshake failed on purpose.",
-      "hook": "The handshake failed on purpose."
-    },
-    {
-      "id": "hardwired-isolation-11",
-      "title": "Hardwired Isolation",
-      "artist": "PDRAGONLABS",
-      "duration": "2:36",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/hardwired-isolation-11",
-      "trackId": "2387662734",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "Soldered alone.",
-      "hook": "Soldered alone."
-    },
-    {
-      "id": "blacklight-protocol-2",
-      "title": "Blacklight Protocol",
-      "artist": "PDRAGONLABS",
-      "duration": "3:10",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/blacklight-protocol-2",
-      "trackId": "2387662710",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "What shows up under the lamp.",
-      "hook": "What shows up under the lamp."
-    },
-    {
-      "id": "neon-labyrinth-12",
-      "title": "Neon Labyrinth",
-      "artist": "PDRAGONLABS",
-      "duration": "2:52",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/neon-labyrinth-12",
-      "trackId": "2387662725",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "Every turn is a color.",
-      "hook": "Every turn is a color."
-    },
-    {
-      "id": "ghost-in-the-machine-8",
-      "title": "Ghost in the Machine",
-      "artist": "PDRAGONLABS",
-      "duration": "2:15",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/ghost-in-the-machine-8",
-      "trackId": "2387662731",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "You left a process running.",
-      "hook": "You left a process running."
-    },
-    {
-      "id": "glitch-cascade-9",
-      "title": "Glitch Cascade",
-      "artist": "PDRAGONLABS",
-      "duration": "1:01",
-      "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/glitch-cascade-9",
-      "trackId": "2387662737",
-      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "One error. Then the hallway.",
-      "hook": "One error. Then the hallway."
+      "note": "Sleeping in the traces.",
+      "hook": "Sleeping in the traces."
     },
     {
       "id": "firewall-kiss-7",
@@ -1330,16 +1154,192 @@
       "hook": "Denied. Closer."
     },
     {
-      "id": "circuit-dream-state-3",
-      "title": "Circuit Dream State",
+      "id": "phantom-upload-13",
+      "title": "Phantom Upload",
       "artist": "PDRAGONLABS",
-      "duration": "2:33",
+      "duration": "2:14",
       "genre": "Cyber Trap",
-      "soundcloud": "https://soundcloud.com/pai-dj/circuit-dream-state-3",
-      "trackId": "2387662746",
+      "soundcloud": "https://soundcloud.com/pai-dj/phantom-upload-13",
+      "trackId": "2387662740",
       "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
-      "note": "Sleeping in the traces.",
-      "hook": "Sleeping in the traces."
+      "note": "It posted itself.",
+      "hook": "It posted itself."
+    },
+    {
+      "id": "glitch-cascade-9",
+      "title": "Glitch Cascade",
+      "artist": "PDRAGONLABS",
+      "duration": "1:01",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/glitch-cascade-9",
+      "trackId": "2387662737",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "One error. Then the hallway.",
+      "hook": "One error. Then the hallway."
+    },
+    {
+      "id": "hardwired-isolation-11",
+      "title": "Hardwired Isolation",
+      "artist": "PDRAGONLABS",
+      "duration": "2:36",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/hardwired-isolation-11",
+      "trackId": "2387662734",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "Soldered alone.",
+      "hook": "Soldered alone."
+    },
+    {
+      "id": "ghost-in-the-machine-8",
+      "title": "Ghost in the Machine",
+      "artist": "PDRAGONLABS",
+      "duration": "2:15",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/ghost-in-the-machine-8",
+      "trackId": "2387662731",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "You left a process running.",
+      "hook": "You left a process running."
+    },
+    {
+      "id": "protocol-breach-14",
+      "title": "Protocol Breach",
+      "artist": "PDRAGONLABS",
+      "duration": "2:20",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/protocol-breach-14",
+      "trackId": "2387662728",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "The handshake failed on purpose.",
+      "hook": "The handshake failed on purpose."
+    },
+    {
+      "id": "neon-labyrinth-12",
+      "title": "Neon Labyrinth",
+      "artist": "PDRAGONLABS",
+      "duration": "2:52",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/neon-labyrinth-12",
+      "trackId": "2387662725",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "Every turn is a color.",
+      "hook": "Every turn is a color."
+    },
+    {
+      "id": "data-ghost-4",
+      "title": "Data Ghost",
+      "artist": "PDRAGONLABS",
+      "duration": "2:31",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/data-ghost-4",
+      "trackId": "2387662722",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "Deleted. Still here.",
+      "hook": "Deleted. Still here."
+    },
+    {
+      "id": "binary-snare-1",
+      "title": "Binary Snare",
+      "artist": "PDRAGONLABS",
+      "duration": "2:41",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/binary-snare-1",
+      "trackId": "2387662719",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "Ones and zeros on the two and four.",
+      "hook": "Ones and zeros on the two and four."
+    },
+    {
+      "id": "digital-leech-5",
+      "title": "Digital Leech",
+      "artist": "PDRAGONLABS",
+      "duration": "2:47",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/digital-leech-5",
+      "trackId": "2387662716",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "It feeds on the signal.",
+      "hook": "It feeds on the signal."
+    },
+    {
+      "id": "echo-chamber-code-6",
+      "title": "Echo Chamber Code",
+      "artist": "PDRAGONLABS",
+      "duration": "2:23",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/echo-chamber-code-6",
+      "trackId": "2387662713",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "The room compiles you.",
+      "hook": "The room compiles you."
+    },
+    {
+      "id": "blacklight-protocol-2",
+      "title": "Blacklight Protocol",
+      "artist": "PDRAGONLABS",
+      "duration": "3:10",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/blacklight-protocol-2",
+      "trackId": "2387662710",
+      "artwork": "https://i1.sndcdn.com/artworks-8qUXKZyyugryn37H-8b5EJQ-t500x500.jpg",
+      "note": "What shows up under the lamp.",
+      "hook": "What shows up under the lamp."
+    },
+    {
+      "id": "correspondence-engine",
+      "title": "Correspondence Engine",
+      "artist": "PDRAGONLABS",
+      "duration": "3:27",
+      "genre": "Cyber Trap",
+      "soundcloud": "https://soundcloud.com/pai-dj/correspondence-engine",
+      "trackId": "2387616762",
+      "artwork": "https://i1.sndcdn.com/artworks-7yoq6OaWAXcntehi-GAivKA-t500x500.jpg",
+      "note": "Letters that write themselves.",
+      "hook": "Letters that write themselves."
+    },
+    {
+      "id": "neon-pulse6-6",
+      "title": "Neon Pulse6",
+      "artist": "PDRAGONLABS",
+      "genre": "Tape",
+      "soundcloud": "https://soundcloud.com/pai-dj/neon-pulse6-6",
+      "trackId": "2342932862",
+      "artwork": "https://i1.sndcdn.com/artworks-lAJEzY02hoAsU6Xy-nENcQQ-t500x500.jpg",
+      "hook": "Neon Pulse6 — leave the deck on.",
+      "note": "Neon Pulse6 — leave the deck on."
+    },
+    {
+      "id": "ill-b3-h3r3-tomorrow",
+      "title": "I'll B3 H3r3 TOmOrrOw",
+      "artist": "PDRAGONLABS",
+      "genre": "Tape",
+      "soundcloud": "https://soundcloud.com/pai-dj/ill-b3-h3r3-tomorrow",
+      "trackId": "2338505294",
+      "artwork": "https://i1.sndcdn.com/artworks-z1PntSc1DVsKUpzm-JEBQyA-t500x500.jpg",
+      "hook": "I'll B3 H3r3 TOmOrrOw — leave the deck on.",
+      "note": "I'll B3 H3r3 TOmOrrOw — leave the deck on."
+    },
+    {
+      "id": "pray",
+      "title": "Pray",
+      "artist": "PDRAGONLABS",
+      "genre": "Tape",
+      "soundcloud": "https://soundcloud.com/pai-dj/pray",
+      "trackId": "2329082081",
+      "artwork": "https://i1.sndcdn.com/artworks-qjlZSrzQToPJdT5v-yRzIlw-t500x500.jpg",
+      "hook": "Pray — leave the deck on.",
+      "note": "Pray — leave the deck on."
+    },
+    {
+      "id": "when-your-words-mean-more-to",
+      "title": "Oh No {When Your Words Mean More to Me} (DJP)",
+      "artist": "PDRAGONLABS",
+      "genre": "Tape",
+      "soundcloud": "https://soundcloud.com/pai-dj/when-your-words-mean-more-to",
+      "trackId": "2209224281",
+      "artwork": "https://i1.sndcdn.com/artworks-cyM43slz3SikilTm-8z6pIw-t500x500.jpg",
+      "hook": "Music TraX by J",
+      "note": "Music TraX by J"
     }
   ],
   "exportedAt": "2026-09-09T18:28:19.740Z",
