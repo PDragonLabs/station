@@ -4,14 +4,25 @@
   "canonical": "https://soundcloud.com/pai-dj",
   "satellite": "https://soundcloud.com/j-kast-603838038",
   "featured": [
+    "end-of-the-lies-studio",
     "dirty-white-boy-we-back",
     "pot-still-on",
     "terminal-pulse",
     "the-room-grew-still",
-    "window-in-the-wall",
-    "clear-reply"
+    "window-in-the-wall"
   ],
   "tracks": [
+    {
+      "id": "end-of-the-lies-studio",
+      "title": "END OF THE LIES",
+      "artist": "PDRAGONLABS",
+      "genre": "Country-rock, Southern hip-hop",
+      "soundcloud": "https://soundcloud.com/pai-dj/end-of-the-lies-studio",
+      "trackId": "2444462313",
+      "artwork": "https://i1.sndcdn.com/artworks-NeCQLvzG5hejQstr-Y9fzxw-t500x500.jpg",
+      "hook": "END OF THE LIES — leave the deck on.",
+      "note": "END OF THE LIES — leave the deck on."
+    },
     {
       "id": "dirty-white-boy-we-back",
       "title": "Dirty White Boy, We Back",
