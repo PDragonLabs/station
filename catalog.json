@@ -4,14 +4,113 @@
   "canonical": "https://soundcloud.com/pai-dj",
   "satellite": "https://soundcloud.com/j-kast-603838038",
   "featured": [
-    "end-of-the-lies-studio",
-    "dirty-white-boy-we-back",
-    "pot-still-on",
-    "terminal-pulse",
-    "the-room-grew-still",
-    "window-in-the-wall"
+    "take-one-slow-breath",
+    "tell-me-something-new-1-234",
+    "the-kid-came-home",
+    "keep-a-place-for-me",
+    "dust-and-ripples-remastered",
+    "ba-da-da-ta"
   ],
   "tracks": [
+    {
+      "id": "take-one-slow-breath",
+      "title": "Take One Slow Breath",
+      "artist": "PDRAGONLABS",
+      "genre": "Deep House Techno",
+      "soundcloud": "https://soundcloud.com/pai-dj/take-one-slow-breath",
+      "trackId": "2413178916",
+      "artwork": "https://i1.sndcdn.com/artworks-AW9MccIj1xULyb1m-aFHCdg-t500x500.jpg",
+      "hook": "Take One Slow Breath — leave the deck on.",
+      "note": "Take One Slow Breath — leave the deck on."
+    },
+    {
+      "id": "tell-me-something-new-1-234",
+      "title": "Tell Me Something New",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/tell-me-something-new-1-234",
+      "trackId": "2413321215",
+      "artwork": "https://i1.sndcdn.com/artworks-9v259npQ4y7zYyL2-ihC9Tg-t500x500.jpg",
+      "hook": "Tell Me Something New — leave the deck on.",
+      "note": "Tell Me Something New — leave the deck on."
+    },
+    {
+      "id": "the-kid-came-home",
+      "title": "The Kid Came Home",
+      "artist": "PDRAGONLABS",
+      "genre": "Country Rock",
+      "soundcloud": "https://soundcloud.com/pai-dj/the-kid-came-home",
+      "trackId": "2437446672",
+      "artwork": "https://i1.sndcdn.com/artworks-QZqeOWjSXuVIMcOO-oeRPXg-t500x500.jpg",
+      "hook": "The Kid Came Home — leave the deck on.",
+      "note": "The Kid Came Home — leave the deck on."
+    },
+    {
+      "id": "keep-a-place-for-me",
+      "title": "Keep a Place for Me",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/keep-a-place-for-me",
+      "trackId": "2439161196",
+      "artwork": "https://i1.sndcdn.com/artworks-UB1hpWm5QV9NBe9S-Nn6Xgw-t500x500.jpg",
+      "hook": "Keep a Place for Me — leave the deck on.",
+      "note": "Keep a Place for Me — leave the deck on."
+    },
+    {
+      "id": "dust-and-ripples-remastered",
+      "title": "Dust and Ripples (remastered)",
+      "artist": "PDRAGONLABS",
+      "genre": "country rock, Southern hip-hop",
+      "soundcloud": "https://soundcloud.com/pai-dj/dust-and-ripples-remastered",
+      "trackId": "2440939269",
+      "artwork": "https://i1.sndcdn.com/artworks-p5vJ2owPZjjw1viY-rZq19g-t500x500.jpg",
+      "hook": "Dust and Ripples (remastered) — leave the deck on.",
+      "note": "Dust and Ripples (remastered) — leave the deck on."
+    },
+    {
+      "id": "ba-da-da-ta",
+      "title": "Ba Da Da Ta",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/ba-da-da-ta",
+      "trackId": "2442821457",
+      "artwork": "https://i1.sndcdn.com/artworks-cJIuuQRQ98Nl0Q0A-zX3bOQ-t500x500.jpg",
+      "hook": "Ba Da Da Ta — leave the deck on.",
+      "note": "Ba Da Da Ta — leave the deck on."
+    },
+    {
+      "id": "numbers-dont-lie-3-remastered",
+      "title": "Numbers Don't Lie _3 (remastered)",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/numbers-dont-lie-3-remastered",
+      "trackId": "2442874137",
+      "artwork": "https://i1.sndcdn.com/artworks-7LT9uaPK7xh2Nog6-YSdJ6Q-t500x500.jpg",
+      "hook": "Numbers Don't Lie _3 (remastered) — leave the deck on.",
+      "note": "Numbers Don't Lie _3 (remastered) — leave the deck on."
+    },
+    {
+      "id": "say-what-you-do",
+      "title": "Say What You Do",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/say-what-you-do",
+      "trackId": "2443834233",
+      "artwork": "https://i1.sndcdn.com/artworks-66Gz3ywEEoaKxzSe-RpxieA-t500x500.jpg",
+      "hook": "Say What You Do — leave the deck on.",
+      "note": "Say What You Do — leave the deck on."
+    },
+    {
+      "id": "where-the-wild-wind-blows",
+      "title": "Where the Wild Wind Blows",
+      "artist": "PDRAGONLABS",
+      "genre": "untagged",
+      "soundcloud": "https://soundcloud.com/pai-dj/where-the-wild-wind-blows",
+      "trackId": "2444140455",
+      "artwork": "https://i1.sndcdn.com/artworks-xgdkWUsVRFh3ejWJ-SuVzjg-t500x500.jpg",
+      "hook": "Where the Wild Wind Blows — leave the deck on.",
+      "note": "Where the Wild Wind Blows — leave the deck on."
+    },
     {
       "id": "end-of-the-lies-studio",
       "title": "END OF THE LIES",
